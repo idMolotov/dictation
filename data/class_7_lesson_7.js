@@ -210,7 +210,7 @@ Object.assign(classLessonsList, {
         },
         {
             'en': ['rise', 'rose', 'risen'],
-            'ru': ['поднимать, всходить'],
+            'ru': ['поднимать, восходить'],
         },
         {
             'en': ['run', 'ran', 'run'],
@@ -226,19 +226,99 @@ Object.assign(classLessonsList, {
         },
         {
             'en': ['sell', 'sold', 'sold'],
-            'ru': ['продать'],
+            'ru': ['продавать'],
         },
         {
             'en': ['send', 'sent', 'sent'],
-            'ru': ['отправлять'],
+            'ru': ['отправить'],
         },
         {
             'en': ['shake', 'shook', 'shaken'],
             'ru': ['трясти'],
         },
         {
-            'en': ['show', 'showed', 'shown'],
-            'ru': ['показывать'],
-        }
+            'en': ['shut', 'shut', 'shut'],
+            'ru': ['закрывать'],
+        },
+        {
+            'en': ['sing', 'sang', 'sung'],
+            'ru': ['петь'],
+        },
+        {
+            'en': ['sit', 'sat', 'sat'],
+            'ru': ['сидеть'],
+        },
+        {
+            'en': ['sleep', 'slept', 'slept'],
+            'ru': ['спать'],
+        },
+        {
+            'en': ['smell', 'smelt', 'smelt'],
+            'ru': ['пахнуть, нюхать'],
+        },
+        {
+            'en': ['speak', 'spoke', 'spoken'],
+            'ru': ['говорить'],
+        },
+        {
+            'en': ['spend', 'spent', 'spent'],
+            'ru': ['тратить'],
+        },
+        {
+            'en': ['stand', 'stood', 'stood'],
+            'ru': ['стоять'],
+        },
+        {
+            'en': ['steal', 'stole', 'stolen'],
+            'ru': ['воровать'],
+        },
+        {
+            'en': ['sting', 'stung', 'stung'],
+            'ru': ['жалить'],
+        },
+        {
+            'en': ['swim', 'swam', 'swum'],
+            'ru': ['плавать'],
+        },
+        {
+            'en': ['take', 'took', 'taken'],
+            'ru': ['брать'],
+        },
+        {
+            'en': ['teach', 'taught', 'taught'],
+            'ru': ['преподавать'],
+        },
+        {
+            'en': ['tell', 'told', 'told'],
+            'ru': ['рассказывать'],
+        },
+        {
+            'en': ['think', 'thought', 'thought'],
+            'ru': ['думать'],
+        },
+        {
+            'en': ['throw', 'threw', 'thrown'],
+            'ru': ['бросать'],
+        },
+        {
+            'en': ['understand', 'understood', 'understood'],
+            'ru': ['понимать'],
+        },
+        {
+            'en': ['wake', 'woke', 'woken'],
+            'ru': ['просыпаться'],
+        },
+        {
+            'en': ['wear', 'wore', 'worn'],
+            'ru': ['носить'],
+        },
+        {
+            'en': ['win', 'won', 'won'],
+            'ru': ['выигрывать'],
+        },
+        {
+            'en': ['write', 'wrote', 'written'],
+            'ru': ['писать'],
+        },
     ],
 });
