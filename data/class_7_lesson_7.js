@@ -237,6 +237,10 @@ Object.assign(classLessonsList, {
             'ru': ['трясти'],
         },
         {
+            'en': ['show', 'showed', 'shown'], 
+            'ru': ['показывать'],
+        },
+        {
             'en': ['shut', 'shut', 'shut'],
             'ru': ['закрывать'],
         },
